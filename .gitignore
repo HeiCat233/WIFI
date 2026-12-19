@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/derived/
+results/**/*.pcap
+results/**/*.csv
+!results/**/metrics.json
+.ipynb_checkpoints/
+

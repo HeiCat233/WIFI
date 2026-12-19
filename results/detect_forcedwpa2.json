@@ -1,0 +1,541 @@
+{
+  "pcap": "D:\\develop\\homework\\WIFI\\wpa3-guard\\data\\raw\\ForcedWPA2.pcap",
+  "window_sec": 10.0,
+  "sae_frames": 379,
+  "bssids": 5,
+  "windows": 59,
+  "alerts": 0,
+  "rows": [
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773617700.777,
+      "commit": 16,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 1.4786,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773617710.777,
+      "commit": 10,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.4697,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773617720.777,
+      "commit": 10,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773617730.777,
+      "commit": 11,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773617740.777,
+      "commit": 11,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773618010.777,
+      "commit": 10,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773618040.777,
+      "commit": 8,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773618070.777,
+      "commit": 15,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 1.1689,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773618100.777,
+      "commit": 8,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773618110.777,
+      "commit": 5,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773618130.777,
+      "commit": 5,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:01:91",
+      "start": 1773618140.777,
+      "commit": 5,
+      "confirm": 9,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617760.777,
+      "commit": 7,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617770.777,
+      "commit": 4,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617790.777,
+      "commit": 7,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617800.777,
+      "commit": 6,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617880.777,
+      "commit": 11,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.8286,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617940.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617950.777,
+      "commit": 12,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 1.1359,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617970.777,
+      "commit": 22,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 4.5633,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773617980.777,
+      "commit": 3,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 2.2298,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:6b",
+      "start": 1773618150.777,
+      "commit": 3,
+      "confirm": 13,
+      "macs": 1,
+      "stat": 0.263,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773617680.777,
+      "commit": 14,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773617690.777,
+      "commit": 7,
+      "confirm": 6,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773617830.777,
+      "commit": 21,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.806,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773617880.777,
+      "commit": 1,
+      "confirm": 4,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773617890.777,
+      "commit": 18,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.458,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773617980.777,
+      "commit": 10,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773617990.777,
+      "commit": 6,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773618050.777,
+      "commit": 6,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773618060.777,
+      "commit": 4,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773618100.777,
+      "commit": 3,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773618110.777,
+      "commit": 6,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:92",
+      "start": 1773618120.777,
+      "commit": 0,
+      "confirm": 3,
+      "macs": 0,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617680.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0075,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617690.777,
+      "commit": 1,
+      "confirm": 2,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617720.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617770.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617820.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617830.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617880.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 2,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617890.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617930.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617940.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617970.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617980.777,
+      "commit": 3,
+      "confirm": 0,
+      "macs": 2,
+      "stat": 0.7974,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773617990.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618010.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618030.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618040.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618050.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0698,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618060.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0256,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618070.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618100.777,
+      "commit": 2,
+      "confirm": 0,
+      "macs": 2,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618110.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618120.777,
+      "commit": 0,
+      "confirm": 1,
+      "macs": 0,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618130.777,
+      "commit": 1,
+      "confirm": 1,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618140.777,
+      "commit": 1,
+      "confirm": 0,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    },
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "start": 1773618150.777,
+      "commit": 1,
+      "confirm": 1,
+      "macs": 1,
+      "stat": 0.0,
+      "alert": false
+    }
+  ]
+}

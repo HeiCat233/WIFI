@@ -1,0 +1,64 @@
+{
+  "protocol": {
+    "source": "data/raw/SAE_Auth.csv",
+    "window_sec": 10.0,
+    "train_end_sec": 540.0,
+    "attacks": [
+      [
+        600.0,
+        1260.0
+      ],
+      [
+        1800.0,
+        2760.0
+      ]
+    ],
+    "semi_synthetic": false,
+    "note": "真实 SAE Commit 计数；CSV 无 MAC 列，固定阈值退化为单特征"
+  },
+  "data": {
+    "sae_events": 64150,
+    "sae_commit": 64103,
+    "sae_confirm": 47,
+    "time_span_sec": 2710.0,
+    "windows": 272,
+    "mu": 5.925925925925926,
+    "sd": 17.108425314307976
+  },
+  "selection": {
+    "h": 10.0,
+    "baseline_m": 100
+  },
+  "cusum": {
+    "n_windows": 268,
+    "positives": 158,
+    "negatives": 110,
+    "tpr": 1.0,
+    "fpr": 0.01818181818181818,
+    "normal_alerts": 2,
+    "segments": 2,
+    "detected": 2,
+    "segment_rate": 1.0,
+    "delays": [
+      10.0,
+      10.0
+    ],
+    "delay_p50": 10.0
+  },
+  "baseline": {
+    "n_windows": 268,
+    "positives": 158,
+    "negatives": 110,
+    "tpr": 0.9367088607594937,
+    "fpr": 0.0,
+    "normal_alerts": 0,
+    "segments": 2,
+    "detected": 2,
+    "segment_rate": 1.0,
+    "delays": [
+      10.0,
+      10.0
+    ],
+    "delay_p50": 10.0
+  }
+}

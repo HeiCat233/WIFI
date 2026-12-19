@@ -1,0 +1,20 @@
+{
+  "csv": "data/raw/SAE_Auth.csv",
+  "rows": 740999,
+  "columns": [
+    "frame.time_epoch",
+    "wlan.fc.type_subtype",
+    "wlan.rsn.capabilities.mfpr",
+    "wlan.rsn.capabilities.mfpc",
+    "wlan.fixed.auth_seq",
+    "wlan.fixed.auth.alg",
+    "Label"
+  ],
+  "label_values": {
+    "Normal": 676846,
+    "SAE_Auth": 64153
+  },
+  "sae_events": 64150,
+  "sae_commit": 64103,
+  "sae_confirm": 47
+}

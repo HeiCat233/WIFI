@@ -1,0 +1,235 @@
+{
+  "protocol": {
+    "semi_synthetic": true,
+    "reason": "官方降级会话无攻击流量；ForcedWPA2 无 WPA2-only Beacon",
+    "trials_per_kind": 200,
+    "beacon_interval_sec": 0.1,
+    "ssid": "Karim",
+    "delta_t_sec": 120.0,
+    "rssi_margin_db": 10.0
+  },
+  "detectors": {
+    "single_frame": {
+      "attack_strong": {
+        "kind": "attack_strong",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      },
+      "attack_mid": {
+        "kind": "attack_mid",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      },
+      "benign_far": {
+        "kind": "benign_far",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      },
+      "benign_gap": {
+        "kind": "benign_gap",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      },
+      "benign_spike": {
+        "kind": "benign_spike",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      }
+    },
+    "sm_min1": {
+      "attack_strong": {
+        "kind": "attack_strong",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      },
+      "attack_mid": {
+        "kind": "attack_mid",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      },
+      "benign_far": {
+        "kind": "benign_far",
+        "trials": 200,
+        "alarms": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.018846005918320894
+        ],
+        "latency_mean_sec": null,
+        "latency_max_sec": null
+      },
+      "benign_gap": {
+        "kind": "benign_gap",
+        "trials": 200,
+        "alarms": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.018846005918320894
+        ],
+        "latency_mean_sec": null,
+        "latency_max_sec": null
+      },
+      "benign_spike": {
+        "kind": "benign_spike",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.0,
+        "latency_max_sec": 0.0
+      }
+    },
+    "sm_min2": {
+      "attack_strong": {
+        "kind": "attack_strong",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.10000000000000142,
+        "latency_max_sec": 0.10000000000000142
+      },
+      "attack_mid": {
+        "kind": "attack_mid",
+        "trials": 200,
+        "alarms": 200,
+        "rate": 1.0,
+        "wilson95": [
+          0.9811539940816791,
+          1.0
+        ],
+        "latency_mean_sec": 0.10000000000000142,
+        "latency_max_sec": 0.10000000000000142
+      },
+      "benign_far": {
+        "kind": "benign_far",
+        "trials": 200,
+        "alarms": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.018846005918320894
+        ],
+        "latency_mean_sec": null,
+        "latency_max_sec": null
+      },
+      "benign_gap": {
+        "kind": "benign_gap",
+        "trials": 200,
+        "alarms": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.018846005918320894
+        ],
+        "latency_mean_sec": null,
+        "latency_max_sec": null
+      },
+      "benign_spike": {
+        "kind": "benign_spike",
+        "trials": 200,
+        "alarms": 0,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.018846005918320894
+        ],
+        "latency_mean_sec": null,
+        "latency_max_sec": null
+      }
+    }
+  },
+  "delta_t_sensitivity": {
+    "30": {
+      "attack_strong": 1.0,
+      "benign_gap": 0.0
+    },
+    "60": {
+      "attack_strong": 1.0,
+      "benign_gap": 0.0
+    },
+    "120": {
+      "attack_strong": 1.0,
+      "benign_gap": 0.0
+    },
+    "300": {
+      "attack_strong": 1.0,
+      "benign_gap": 1.0
+    }
+  },
+  "rssi_margin_sensitivity": {
+    "0": {
+      "attack_mid": 0.0,
+      "benign_far": 0.0
+    },
+    "5": {
+      "attack_mid": 0.0,
+      "benign_far": 0.0
+    },
+    "10": {
+      "attack_mid": 1.0,
+      "benign_far": 0.0
+    },
+    "15": {
+      "attack_mid": 1.0,
+      "benign_far": 0.0
+    }
+  }
+}

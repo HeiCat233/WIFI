@@ -1,0 +1,22 @@
+{
+  "pcap": "D:\\develop\\homework\\WIFI\\wpa3-guard\\data\\raw\\ForcedWPA2.pcap",
+  "packets_scanned": 50000,
+  "sae_frames": 379,
+  "sae_commit": 339,
+  "sae_confirm": 40,
+  "sae_bssids": 5,
+  "sae_sources": 5,
+  "sae_groups": {
+    "19": 339
+  },
+  "beacons": 21677,
+  "ssids": 1,
+  "bssids": 1,
+  "akm_distribution": {
+    "00-0f-ac:8": 2274,
+    "(none)": 19403
+  },
+  "has_sae_akm": 2274,
+  "has_psk_akm": 0,
+  "wpa2_only": 0
+}
