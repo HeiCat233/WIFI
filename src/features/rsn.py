@@ -14,6 +14,7 @@ RSN Capabilities：
 """
 from __future__ import annotations
 
+import statistics
 from dataclasses import dataclass
 
 from scapy.layers.dot11 import Dot11, Dot11Beacon, Dot11Elt
@@ -32,6 +33,36 @@ class BeaconInfo:
     mfpc: bool
     mfpr: bool
     rssi: float | None
+    beacon_int: int | None = None   # Beacon 间隔（TU）
+    cap_info: int | None = None     # Capability Information 字段
+    frame_len: int | None = None    # 802.11 帧长（字节，按抓到的内容算）
+
+
+def beacon_signature(b: BeaconInfo) -> tuple:
+    """Beacon 的“形态”：SSID、AKM 集合、Beacon 间隔、privacy 位、PMF 位。
+
+    同一个 BSSID 下出现多种形态，说明不止一台设备在用这个地址（或者 AP 被重新配置过）。
+    """
+    return (b.ssid, tuple(sorted(b.akms)), b.beacon_int,
+            None if b.cap_info is None else bool(b.cap_info & 0x0010), b.mfpc, b.mfpr)
+
+
+def signature_row(sig: tuple, frames: int = 0, rssi: float | None = None,
+                  first_ts: float | None = None, last_ts: float | None = None) -> dict:
+    """把形态元组写成可以直接放进 JSON 的字段。"""
+    return {
+        "ssid": sig[0],
+        "ssid_hidden": sig[0] == "",
+        "akms": list(sig[1]) or ["(none)"],
+        "beacon_int": sig[2],
+        "privacy": sig[3],
+        "pmf_capable": sig[4],
+        "pmf_required": sig[5],
+        "frames": frames,
+        "median_rssi": rssi,
+        "first_ts": first_ts,
+        "last_ts": last_ts,
+    }
 
 
 def iter_elts(pkt) -> list[tuple[int, bytes]]:
@@ -93,6 +124,8 @@ def parse_beacon(pkt) -> BeaconInfo | None:
             rssi = float(pkt["RadioTap"].dBm_AntSignal)
         except Exception:
             rssi = None
+    # scapy 的 cap 字段按大端解释，int() 得到的是字节交换后的值；这里直接按原始字节（小端）读
+    head = bytes(pkt[Dot11Beacon])[:12]
     return BeaconInfo(
         ts=float(pkt.time),
         bssid=str(dot11.addr2).lower(),
@@ -101,5 +134,39 @@ def parse_beacon(pkt) -> BeaconInfo | None:
         mfpc=mfpc,
         mfpr=mfpr,
         rssi=rssi,
+        beacon_int=int.from_bytes(head[8:10], "little"),
+        cap_info=int.from_bytes(head[10:12], "little"),
+        frame_len=len(pkt[Dot11]),
     )
+
+
+def bssid_populations(beacons) -> dict[str, list[dict]]:
+    """按形态拆分每个 BSSID 的 Beacon，返回 {bssid: [形态统计, ...]}（按帧数降序）。
+
+    用来在真实抓包里发现“同一 BSSID、不同 Beacon 形态”的情况（伪造 AP 克隆了目标 AP 的地址）。
+    每种形态的字段见 signature_row。
+    """
+    groups: dict[tuple[str, tuple], list[BeaconInfo]] = {}
+    for b in beacons:
+        groups.setdefault((b.bssid, beacon_signature(b)), []).append(b)
+    out: dict[str, list[dict]] = {}
+    for (bssid, sig), rows in groups.items():
+        rssi = [b.rssi for b in rows if b.rssi is not None]
+        out.setdefault(bssid, []).append(signature_row(
+            sig, len(rows), statistics.median(rssi) if rssi else None, rows[0].ts, rows[-1].ts))
+    for rows in out.values():
+        rows.sort(key=lambda r: -r["frames"])
+    return out
+
+
+def mixed_bssids(populations: dict[str, list[dict]], min_frames: int = 5,
+                 min_share: float = 0.01) -> list[str]:
+    """同一 BSSID 下至少两种形态都占了一定帧数，返回这些 BSSID。"""
+    out = []
+    for bssid, rows in populations.items():
+        total = sum(r["frames"] for r in rows)
+        n = sum(1 for r in rows if r["frames"] >= min_frames and r["frames"] >= min_share * total)
+        if n >= 2:
+            out.append(bssid)
+    return sorted(out)
 

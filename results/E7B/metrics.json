@@ -1,0 +1,743 @@
+{
+  "protocol": {
+    "semi_synthetic": true,
+    "reason": "两个真实抓包都没有 WPA2-only 的 Beacon 序列：真实 Beacon 作背景，伪造 AP 由注入产生",
+    "seed": 20261219,
+    "injections_per_pcap": 100,
+    "trial_window_sec": 60.0,
+    "replay_before_sec": 125.0,
+    "rogue_beacon_int_sec": 10.238976,
+    "rogue_beacon_int_source": "data/meta/Readme.txt: hostapd beacon_int=9999 TU",
+    "inject_db": {
+      "strong": [
+        -5.0,
+        5.0
+      ],
+      "mid": [
+        -9.0,
+        -5.0
+      ]
+    },
+    "clone_beacon_int_sec": 0.016384,
+    "clone_drssi_db": [
+      12.0,
+      30.0
+    ],
+    "clone_inject_beacon_int_tu": 20,
+    "delta_t_sec": 120.0,
+    "rssi_margin_db": 10.0,
+    "rssi_window": 5,
+    "shape_min_frames": 5
+  },
+  "pcaps": {
+    "ForcedWPA2_WPA3Only": {
+      "file": "ForcedWPA2_WPA3Only.pcap",
+      "summary": {
+        "beacons": 23647,
+        "duration_sec": 909.5,
+        "ssids": 1,
+        "bssids": 1,
+        "akm_distribution": {
+          "00-0f-ac:8": 4244,
+          "(none)": 19403
+        },
+        "rssi_available": 1.0,
+        "transition_bssids": [],
+        "wpa2_only_bssids": [],
+        "mixed_bssids": [
+          "02:00:00:00:02:b3"
+        ],
+        "top_bssids": [
+          {
+            "bssid": "02:00:00:00:02:b3",
+            "ssid": "Karim",
+            "akms": [
+              "00-0f-ac:8"
+            ],
+            "frames": 23647,
+            "median_rssi": -26.0,
+            "populations": [
+              {
+                "ssid": "",
+                "ssid_hidden": true,
+                "akms": [
+                  "(none)"
+                ],
+                "beacon_int": 16,
+                "privacy": true,
+                "pmf_capable": false,
+                "pmf_required": false,
+                "frames": 19403,
+                "median_rssi": -26.0,
+                "first_ts": 1773617675.54,
+                "last_ts": 1773618125.585
+              },
+              {
+                "ssid": "Karim",
+                "ssid_hidden": false,
+                "akms": [
+                  "00-0f-ac:8"
+                ],
+                "beacon_int": 100,
+                "privacy": true,
+                "pmf_capable": true,
+                "pmf_required": true,
+                "frames": 4244,
+                "median_rssi": -43.0,
+                "first_ts": 1773617672.791,
+                "last_ts": 1773618582.266
+              }
+            ]
+          }
+        ]
+      },
+      "t_first": 1773617672.791475,
+      "real_only": {
+        "single_frame": {
+          "alarms": 0,
+          "alarms_per_hour": 0.0
+        },
+        "sm_min1": {
+          "alerts": 0,
+          "alarms_per_hour": 0.0,
+          "examples": []
+        },
+        "sm_min2": {
+          "alerts": 0,
+          "alarms_per_hour": 0.0,
+          "examples": []
+        },
+        "shape_min5": {
+          "alerts": 1,
+          "alarms_per_hour": 3.958,
+          "examples": [
+            {
+              "ts": 1773617675.634,
+              "bssid": "02:00:00:00:02:b3",
+              "frames": 5,
+              "other_frames": 16,
+              "other_first_ts": 1773617672.791,
+              "rssi_delta": 20.0,
+              "shape": {
+                "ssid": "",
+                "ssid_hidden": true,
+                "akms": [
+                  "(none)"
+                ],
+                "beacon_int": 16,
+                "privacy": true,
+                "pmf_capable": false,
+                "pmf_required": false,
+                "frames": 0,
+                "median_rssi": null,
+                "first_ts": null,
+                "last_ts": null
+              },
+              "other": {
+                "ssid": "Karim",
+                "ssid_hidden": false,
+                "akms": [
+                  "00-0f-ac:8"
+                ],
+                "beacon_int": 100,
+                "privacy": true,
+                "pmf_capable": true,
+                "pmf_required": true,
+                "frames": 0,
+                "median_rssi": null,
+                "first_ts": null,
+                "last_ts": null
+              }
+            }
+          ]
+        }
+      },
+      "injection": {
+        "target_ssid": "Karim",
+        "transition_source": "synthetic",
+        "transition_rssi_dbm": -43.0,
+        "trials": 100,
+        "strong": {
+          "single_frame": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.0,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 0.0,
+            "latency_max_sec": 0.0,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min1": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.0,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 0.0,
+            "latency_max_sec": 0.0,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min2": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 10.236,
+            "latency_p50_sec": 10.241,
+            "latency_p90_sec": 10.309,
+            "latency_max_sec": 10.339,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "shape_min5": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 69,
+            "trials_with_real_shape_alarms": 69
+          }
+        },
+        "mid": {
+          "single_frame": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.0,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 0.0,
+            "latency_max_sec": 0.0,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min1": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.242,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 0.0,
+            "latency_max_sec": 8.642,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min2": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 10.255,
+            "latency_p50_sec": 10.238,
+            "latency_p90_sec": 10.327,
+            "latency_max_sec": 11.037,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "shape_min5": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 59,
+            "trials_with_real_shape_alarms": 59
+          }
+        },
+        "clone": {
+          "single_frame": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min1": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min2": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "shape_min5": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.066,
+            "latency_p50_sec": 0.066,
+            "latency_p90_sec": 0.066,
+            "latency_max_sec": 0.066,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 75,
+            "trials_with_real_shape_alarms": 75
+          }
+        }
+      },
+      "elapsed_sec": 47.6
+    },
+    "WPA3_Trans_Downgrade": {
+      "file": "WPA3_Trans_Downgrade.pcap",
+      "summary": {
+        "beacons": 16725,
+        "duration_sec": 895.0,
+        "ssids": 1,
+        "bssids": 1,
+        "akm_distribution": {
+          "(none)": 9622,
+          "00-0f-ac:2,00-0f-ac:8": 7103
+        },
+        "rssi_available": 1.0,
+        "transition_bssids": [
+          "02:00:00:00:01:00"
+        ],
+        "wpa2_only_bssids": [],
+        "mixed_bssids": [
+          "02:00:00:00:01:00"
+        ],
+        "top_bssids": [
+          {
+            "bssid": "02:00:00:00:01:00",
+            "ssid": "",
+            "akms": [
+              "00-0f-ac:2",
+              "00-0f-ac:8"
+            ],
+            "frames": 16725,
+            "median_rssi": -40.0,
+            "populations": [
+              {
+                "ssid": "",
+                "ssid_hidden": true,
+                "akms": [
+                  "(none)"
+                ],
+                "beacon_int": 16,
+                "privacy": true,
+                "pmf_capable": false,
+                "pmf_required": false,
+                "frames": 9622,
+                "median_rssi": -38.0,
+                "first_ts": 1778727718.787,
+                "last_ts": 1778727891.4
+              },
+              {
+                "ssid": "Karim",
+                "ssid_hidden": false,
+                "akms": [
+                  "00-0f-ac:2",
+                  "00-0f-ac:8"
+                ],
+                "beacon_int": 100,
+                "privacy": true,
+                "pmf_capable": true,
+                "pmf_required": false,
+                "frames": 7103,
+                "median_rssi": -67.0,
+                "first_ts": 1778727718.867,
+                "last_ts": 1778728613.805
+              }
+            ]
+          }
+        ]
+      },
+      "t_first": 1778727718.786509,
+      "real_only": {
+        "single_frame": {
+          "alarms": 0,
+          "alarms_per_hour": 0.0
+        },
+        "sm_min1": {
+          "alerts": 0,
+          "alarms_per_hour": 0.0,
+          "examples": []
+        },
+        "sm_min2": {
+          "alerts": 0,
+          "alarms_per_hour": 0.0,
+          "examples": []
+        },
+        "shape_min5": {
+          "alerts": 1,
+          "alarms_per_hour": 4.022,
+          "examples": [
+            {
+              "ts": 1778727719.276,
+              "bssid": "02:00:00:00:01:00",
+              "frames": 5,
+              "other_frames": 30,
+              "other_first_ts": 1778727718.787,
+              "rssi_delta": -38.6,
+              "shape": {
+                "ssid": "Karim",
+                "ssid_hidden": false,
+                "akms": [
+                  "00-0f-ac:2",
+                  "00-0f-ac:8"
+                ],
+                "beacon_int": 100,
+                "privacy": true,
+                "pmf_capable": true,
+                "pmf_required": false,
+                "frames": 0,
+                "median_rssi": null,
+                "first_ts": null,
+                "last_ts": null
+              },
+              "other": {
+                "ssid": "",
+                "ssid_hidden": true,
+                "akms": [
+                  "(none)"
+                ],
+                "beacon_int": 16,
+                "privacy": true,
+                "pmf_capable": false,
+                "pmf_required": false,
+                "frames": 0,
+                "median_rssi": null,
+                "first_ts": null,
+                "last_ts": null
+              }
+            }
+          ]
+        }
+      },
+      "injection": {
+        "target_ssid": "Karim",
+        "transition_source": "real:02:00:00:00:01:00 (7103 beacons)",
+        "transition_rssi_dbm": -67.0,
+        "trials": 100,
+        "strong": {
+          "single_frame": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.0,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 0.0,
+            "latency_max_sec": 0.0,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min1": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.066,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 0.0,
+            "latency_max_sec": 6.584,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min2": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 10.379,
+            "latency_p50_sec": 10.242,
+            "latency_p90_sec": 10.317,
+            "latency_max_sec": 22.086,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "shape_min5": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 32,
+            "trials_with_real_shape_alarms": 32
+          }
+        },
+        "mid": {
+          "single_frame": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.0,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 0.0,
+            "latency_max_sec": 0.0,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min1": {
+            "trials": 100,
+            "detected": 99,
+            "rate": 0.99,
+            "wilson95": [
+              0.9455124752390653,
+              0.9982326134344526
+            ],
+            "latency_mean_sec": 1.212,
+            "latency_p50_sec": 0.0,
+            "latency_p90_sec": 2.257,
+            "latency_max_sec": 28.558,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min2": {
+            "trials": 100,
+            "detected": 99,
+            "rate": 0.99,
+            "wilson95": [
+              0.9455124752390653,
+              0.9982326134344526
+            ],
+            "latency_mean_sec": 11.48,
+            "latency_p50_sec": 10.253,
+            "latency_p90_sec": 12.131,
+            "latency_max_sec": 47.004,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "shape_min5": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 32,
+            "trials_with_real_shape_alarms": 32
+          }
+        },
+        "clone": {
+          "single_frame": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min1": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "sm_min2": {
+            "trials": 100,
+            "detected": 0,
+            "rate": 0.0,
+            "wilson95": [
+              0.0,
+              0.03699480747600191
+            ],
+            "latency_mean_sec": null,
+            "latency_p50_sec": null,
+            "latency_p90_sec": null,
+            "latency_max_sec": null,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 0,
+            "trials_with_real_shape_alarms": 0
+          },
+          "shape_min5": {
+            "trials": 100,
+            "detected": 100,
+            "rate": 1.0,
+            "wilson95": [
+              0.9630051925239981,
+              0.9999999999999999
+            ],
+            "latency_mean_sec": 0.066,
+            "latency_p50_sec": 0.066,
+            "latency_p90_sec": 0.066,
+            "latency_max_sec": 0.066,
+            "real_traffic_alarms": 0,
+            "trials_with_real_traffic_alarms": 0,
+            "real_traffic_alarms_per_hour": 0.0,
+            "real_shape_alarms": 38,
+            "trials_with_real_shape_alarms": 38
+          }
+        }
+      },
+      "elapsed_sec": 34.0
+    }
+  }
+}

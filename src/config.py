@@ -62,11 +62,30 @@ class BaselineConfig:
 
 @dataclass
 class DowngradeConfig:
-    """过渡模式降级状态机参数（算法参数，需消融）。"""
+    """过渡模式降级状态机参数（算法参数，需消融）与 E7 仿真场景参数。"""
 
     delta_t_sec: float = 120.0
     rssi_margin_db: float = 10.0
-    delta_t_sensitivity: tuple[float, ...] = (30.0, 60.0, 120.0, 300.0)
+    # RSSI 用最近几帧的均值参与比较；1 等价于只用最后一帧（原行为）。
+    rssi_window: int = 5
+    rssi_window_sensitivity: tuple[int, ...] = (1, 2, 5, 10)
+    delta_t_sensitivity: tuple[float, ...] = (30.0, 60.0, 90.0, 120.0, 180.0, 300.0)
+    rssi_margin_sensitivity: tuple[float, ...] = (0.0, 3.0, 5.0, 8.0, 10.0, 12.0, 15.0, 20.0)
+    # 伪造 AP 的 Beacon 间隔：合法 AP 为 100 TU。
+    # 主结果用官方攻击配置 beacon_int=9999 TU（data/meta/Readme.txt），即约 10.24 s 一帧；
+    # 但 ForcedWPA2 抓包里疑似攻击 AP 的实测值是 16 TU（16.4 ms），敏感性分析两者都覆盖。
+    legit_beacon_int_sec: float = 100 * 1.024e-3
+    rogue_beacon_int_sec: float = 9999 * 1.024e-3
+    rogue_beacon_int_sensitivity: tuple[float, ...] = (
+        16 * 1.024e-3, 100 * 1.024e-3, 1000 * 1.024e-3, 9999 * 1.024e-3)
+    # 同一 BSSID 下 Beacon 形态不一致的检查（BssidShapeCheck）：每种形态至少观测到几帧才参与比较。
+    # 事先设定，与 mixed_bssids 统计量的阈值一致；1 等价于见到就报。
+    shape_min_frames: int = 5
+    shape_min_frames_sensitivity: tuple[int, ...] = (1, 2, 5, 10, 50)
+    # 克隆 BSSID 的伪造 AP：按两个真实抓包里疑似攻击 AP 的实测形态设定。
+    # Beacon 间隔 16 TU；信号比合法 AP 分别强 17 dB（ForcedWPA2）和 29 dB（WPA3_Trans_Downgrade）。
+    clone_beacon_int_sec: float = 16 * 1.024e-3
+    clone_drssi_db: tuple[float, float] = (12.0, 30.0)
 
 
 @dataclass

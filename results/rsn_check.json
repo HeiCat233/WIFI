@@ -1,0 +1,48 @@
+{
+  "pcaps": [
+    {
+      "pcap": "data\\raw\\ForcedWPA2_WPA3Only.pcap",
+      "tshark_csv": "data\\derived\\tshark\\ForcedWPA2_WPA3Only.csv",
+      "beacons_ours": 23647,
+      "beacons_tshark": 23647,
+      "only_ours": 0,
+      "only_tshark": 0,
+      "compared": 23647,
+      "categories": {
+        "akm_equal": 4244,
+        "both_none": 19403
+      },
+      "akm_agreement": 1.0,
+      "mfpc_agreement": 1.0,
+      "mfpr_agreement": 1.0,
+      "bssid_agreement": 1.0,
+      "no_akm_frames": 19403,
+      "no_akm_frames_truncated": 0,
+      "all_frames_truncated": 0,
+      "mismatching_frames": 0,
+      "mismatch_examples": []
+    },
+    {
+      "pcap": "data\\raw\\WPA3_Trans_Downgrade.pcap",
+      "tshark_csv": "data\\derived\\tshark\\WPA3_Trans_Downgrade.csv",
+      "beacons_ours": 16725,
+      "beacons_tshark": 16725,
+      "only_ours": 0,
+      "only_tshark": 0,
+      "compared": 16725,
+      "categories": {
+        "both_none": 9622,
+        "akm_equal": 7103
+      },
+      "akm_agreement": 1.0,
+      "mfpc_agreement": 1.0,
+      "mfpr_agreement": 1.0,
+      "bssid_agreement": 1.0,
+      "no_akm_frames": 9622,
+      "no_akm_frames_truncated": 0,
+      "all_frames_truncated": 0,
+      "mismatching_frames": 0,
+      "mismatch_examples": []
+    }
+  ]
+}

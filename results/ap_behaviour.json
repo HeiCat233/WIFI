@@ -1,0 +1,3550 @@
+{
+ "strong_db": -34,
+ "weak_db": -38,
+ "pcaps": {
+  "ForcedWPA2_WPA3Only": {
+   "file": "ForcedWPA2_WPA3Only.pcap",
+   "packets": 551295,
+   "duration_sec": 909.9,
+   "bands_dbm": {
+    "strong_at_or_above": -34,
+    "weak_at_or_below": -38
+   },
+   "addresses_sending": 813,
+   "bssids_reported": 20,
+   "bssids": [
+    {
+     "bssid": "02:00:00:00:02:b3",
+     "sent_frames": 107221,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "Beacon",
+       "band": "weak",
+       "frames": 4254,
+       "median_rssi": -43.0,
+       "first_sec": 0.2,
+       "last_sec": 909.7
+      },
+      {
+       "type": "data",
+       "frame": "Data",
+       "band": "weak",
+       "frames": 1092,
+       "median_rssi": -42.0,
+       "first_sec": 0.5,
+       "last_sec": 909.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeResp",
+       "band": "weak",
+       "frames": 4621,
+       "median_rssi": -43,
+       "first_sec": 2.8,
+       "last_sec": 906.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "Beacon",
+       "band": "strong",
+       "frames": 19392,
+       "median_rssi": -26.0,
+       "first_sec": 2.9,
+       "last_sec": 631.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeResp",
+       "band": "strong",
+       "frames": 1880,
+       "median_rssi": -26.0,
+       "first_sec": 2.9,
+       "last_sec": 452.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "strong",
+       "frames": 61,
+       "median_rssi": -26,
+       "first_sec": 8.1,
+       "last_sec": 439.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 355,
+       "median_rssi": -43,
+       "first_sec": 8.2,
+       "last_sec": 549.9
+      },
+      {
+       "type": "data",
+       "frame": "Data",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 103.9,
+       "last_sec": 103.9
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "weak",
+       "frames": 112,
+       "median_rssi": -42.0,
+       "first_sec": 204.8,
+       "last_sec": 477.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocResp",
+       "band": "weak",
+       "frames": 18,
+       "median_rssi": -44.0,
+       "first_sec": 457.2,
+       "last_sec": 549.9
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 1234,
+       "median_rssi": -43.0,
+       "first_sec": 457.3,
+       "last_sec": 881.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 101,
+       "median_rssi": -43,
+       "first_sec": 457.4,
+       "last_sec": 806.4
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "noRSSI",
+       "frames": 1559,
+       "median_rssi": null,
+       "first_sec": 458.0,
+       "last_sec": 575.6
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 64629,
+       "median_rssi": -25,
+       "first_sec": 459.9,
+       "last_sec": 909.9
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 7795,
+       "median_rssi": -46,
+       "first_sec": 463.4,
+       "last_sec": 909.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "weak",
+       "frames": 59,
+       "median_rssi": -44,
+       "first_sec": 469.1,
+       "last_sec": 643.7
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 45,
+       "median_rssi": -36,
+       "first_sec": 486.6,
+       "last_sec": 903.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "Disassoc",
+       "band": "weak",
+       "frames": 8,
+       "median_rssi": -44.0,
+       "first_sec": 580.1,
+       "last_sec": 580.1
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -33.0,
+       "first_sec": 756.6,
+       "last_sec": 756.7
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 756.9,
+       "last_sec": 756.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeResp",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 893.1,
+       "last_sec": 893.1
+      },
+      {
+       "type": "mgmt",
+       "frame": "Beacon",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 908.1,
+       "last_sec": 908.1
+      }
+     ],
+     "beacon_shapes": [
+      {
+       "frame": "Beacon",
+       "band": "weak",
+       "ssid": "Karim",
+       "ssid_hidden": false,
+       "akms": [
+        "SAE"
+       ],
+       "beacon_int": 100,
+       "privacy": true,
+       "pmf_capable": true,
+       "pmf_required": true,
+       "frames": 4242,
+       "median_rssi": -43.0,
+       "first_sec": 0.2,
+       "last_sec": 909.7
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "weak",
+       "ssid": "Karim",
+       "ssid_hidden": false,
+       "akms": [
+        "SAE"
+       ],
+       "beacon_int": 100,
+       "privacy": true,
+       "pmf_capable": true,
+       "pmf_required": true,
+       "frames": 4617,
+       "median_rssi": -43,
+       "first_sec": 2.8,
+       "last_sec": 906.3
+      },
+      {
+       "frame": "Beacon",
+       "band": "strong",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 19391,
+       "median_rssi": -26,
+       "first_sec": 2.9,
+       "last_sec": 453.0
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "strong",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 1880,
+       "median_rssi": -26.0,
+       "first_sec": 2.9,
+       "last_sec": 452.8
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "weak",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 4,
+       "median_rssi": -43.5,
+       "first_sec": 31.3,
+       "last_sec": 391.0
+      },
+      {
+       "frame": "Beacon",
+       "band": "weak",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 12,
+       "median_rssi": -72.5,
+       "first_sec": 32.4,
+       "last_sec": 415.2
+      },
+      {
+       "frame": "Beacon",
+       "band": "strong",
+       "ssid": "Karim",
+       "ssid_hidden": false,
+       "akms": [
+        "SAE"
+       ],
+       "beacon_int": 100,
+       "privacy": true,
+       "pmf_capable": true,
+       "pmf_required": true,
+       "frames": 1,
+       "median_rssi": -34,
+       "first_sec": 631.6,
+       "last_sec": 631.6
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "mid",
+       "ssid": "Karim",
+       "ssid_hidden": false,
+       "akms": [
+        "SAE"
+       ],
+       "beacon_int": 100,
+       "privacy": true,
+       "pmf_capable": true,
+       "pmf_required": true,
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 893.1,
+       "last_sec": 893.1
+      },
+      {
+       "frame": "Beacon",
+       "band": "mid",
+       "ssid": "Karim",
+       "ssid_hidden": false,
+       "akms": [
+        "SAE"
+       ],
+       "beacon_int": 100,
+       "privacy": true,
+       "pmf_capable": true,
+       "pmf_required": true,
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 908.1,
+       "last_sec": 908.1
+      }
+     ],
+     "auth_sent": [
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 13,
+       "frames": 56,
+       "median_rssi": -26.0,
+       "first_sec": 8.1,
+       "last_sec": 439.2
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 315,
+       "median_rssi": -43,
+       "first_sec": 8.2,
+       "last_sec": 549.8
+      },
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 13,
+       "frames": 5,
+       "median_rssi": -26,
+       "first_sec": 22.3,
+       "last_sec": 216.5
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 40,
+       "median_rssi": -43.0,
+       "first_sec": 22.4,
+       "last_sec": 549.9
+      }
+     ],
+     "assoc_req_akm": [
+      {
+       "ssid": "Karim",
+       "akms": [
+        "SAE"
+       ],
+       "frames": 7
+      }
+     ],
+     "eapol": {
+      "AP->STA/weak": 28,
+      "STA->AP/n/a": 8
+     }
+    },
+    {
+     "bssid": "02:00:00:00:01:91",
+     "sent_frames": 51918,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 15,
+       "median_rssi": -34,
+       "first_sec": 36.9,
+       "last_sec": 256.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -31.5,
+       "first_sec": 36.9,
+       "last_sec": 441.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 124,
+       "median_rssi": -54.0,
+       "first_sec": 41.0,
+       "last_sec": 517.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 34,
+       "median_rssi": -36.0,
+       "first_sec": 41.7,
+       "last_sec": 490.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "mid",
+       "frames": 5,
+       "median_rssi": -36,
+       "first_sec": 44.2,
+       "last_sec": 430.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "strong",
+       "frames": 5,
+       "median_rssi": -34,
+       "first_sec": 50.6,
+       "last_sec": 474.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -36.5,
+       "first_sec": 341.8,
+       "last_sec": 430.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 3,
+       "median_rssi": -40,
+       "first_sec": 404.8,
+       "last_sec": 461.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -38,
+       "first_sec": 461.0,
+       "last_sec": 461.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 23,
+       "median_rssi": -40,
+       "first_sec": 461.1,
+       "last_sec": 870.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -35,
+       "first_sec": 461.1,
+       "last_sec": 672.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 15,
+       "median_rssi": -42,
+       "first_sec": 461.2,
+       "last_sec": 803.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -36.5,
+       "first_sec": 461.7,
+       "last_sec": 475.5
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "weak",
+       "frames": 328,
+       "median_rssi": -41.0,
+       "first_sec": 464.5,
+       "last_sec": 814.9
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "mid",
+       "frames": 81,
+       "median_rssi": -36,
+       "first_sec": 470.2,
+       "last_sec": 814.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -34,
+       "first_sec": 474.5,
+       "last_sec": 474.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 5,
+       "median_rssi": -34,
+       "first_sec": 474.6,
+       "last_sec": 504.6
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -34,
+       "first_sec": 474.6,
+       "last_sec": 474.6
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 223,
+       "median_rssi": -34,
+       "first_sec": 474.7,
+       "last_sec": 843.8
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 47737,
+       "median_rssi": -42,
+       "first_sec": 475.4,
+       "last_sec": 909.9
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "strong",
+       "frames": 26,
+       "median_rssi": -33.5,
+       "first_sec": 478.2,
+       "last_sec": 686.9
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 3282,
+       "median_rssi": -37.0,
+       "first_sec": 483.8,
+       "last_sec": 903.3
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 5,
+       "median_rssi": -34,
+       "first_sec": 50.6,
+       "last_sec": 474.4
+      },
+      {
+       "band": "mid",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -36.5,
+       "first_sec": 341.8,
+       "last_sec": 430.9
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -44.0,
+       "first_sec": 404.8,
+       "last_sec": 460.9
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 1,
+       "median_rssi": -40,
+       "first_sec": 461.0,
+       "last_sec": 461.0
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/mid": 2,
+      "AP->STA/weak": 1,
+      "STA->AP/n/a": 17
+     }
+    },
+    {
+     "bssid": "02:00:00:00:02:6b",
+     "sent_frames": 24245,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 7,
+       "median_rssi": -36,
+       "first_sec": 26.1,
+       "last_sec": 406.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 27,
+       "median_rssi": -29,
+       "first_sec": 86.0,
+       "last_sec": 664.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 14,
+       "median_rssi": -42.0,
+       "first_sec": 97.7,
+       "last_sec": 909.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 3,
+       "median_rssi": -38,
+       "first_sec": 103.6,
+       "last_sec": 211.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -34.0,
+       "first_sec": 275.3,
+       "last_sec": 307.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -36,
+       "first_sec": 308.3,
+       "last_sec": 483.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 483.4,
+       "last_sec": 483.4
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -36,
+       "first_sec": 483.5,
+       "last_sec": 483.5
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "mid",
+       "frames": 7,
+       "median_rssi": -36,
+       "first_sec": 483.7,
+       "last_sec": 909.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -37,
+       "first_sec": 483.7,
+       "last_sec": 488.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -32.5,
+       "first_sec": 483.8,
+       "last_sec": 486.7
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 16188,
+       "median_rssi": -29.0,
+       "first_sec": 483.8,
+       "last_sec": 909.6
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "weak",
+       "frames": 96,
+       "median_rssi": -41.0,
+       "first_sec": 484.1,
+       "last_sec": 909.9
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 5541,
+       "median_rssi": -40,
+       "first_sec": 484.9,
+       "last_sec": 909.9
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 2343,
+       "median_rssi": -37,
+       "first_sec": 485.0,
+       "last_sec": 908.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 6,
+       "median_rssi": -40.0,
+       "first_sec": 486.7,
+       "last_sec": 488.6
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -29,
+       "first_sec": 667.4,
+       "last_sec": 667.4
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 3,
+       "median_rssi": -38,
+       "first_sec": 103.6,
+       "last_sec": 211.9
+      },
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -34.0,
+       "first_sec": 275.3,
+       "last_sec": 307.3
+      },
+      {
+       "band": "mid",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -36.5,
+       "first_sec": 308.3,
+       "last_sec": 483.3
+      },
+      {
+       "band": "mid",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 1,
+       "median_rssi": -35,
+       "first_sec": 483.4,
+       "last_sec": 483.4
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/mid": 1,
+      "STA->AP/n/a": 3
+     }
+    },
+    {
+     "bssid": "02:00:00:00:02:92",
+     "sent_frames": 14194,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 355,
+       "median_rssi": -45,
+       "first_sec": 3.8,
+       "last_sec": 457.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 17,
+       "median_rssi": -42,
+       "first_sec": 10.6,
+       "last_sec": 457.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 18,
+       "median_rssi": -36.0,
+       "first_sec": 160.3,
+       "last_sec": 457.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -36,
+       "first_sec": 162.8,
+       "last_sec": 381.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -39,
+       "first_sec": 457.2,
+       "last_sec": 457.2
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 33,
+       "median_rssi": -40,
+       "first_sec": 457.3,
+       "last_sec": 905.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 457.4,
+       "last_sec": 457.4
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 1035,
+       "median_rssi": -40,
+       "first_sec": 457.4,
+       "last_sec": 905.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 4,
+       "median_rssi": -40.5,
+       "first_sec": 457.4,
+       "last_sec": 462.3
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 51,
+       "median_rssi": -36,
+       "first_sec": 457.6,
+       "last_sec": 891.3
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 3579,
+       "median_rssi": -35,
+       "first_sec": 457.7,
+       "last_sec": 909.5
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 9027,
+       "median_rssi": -33,
+       "first_sec": 460.1,
+       "last_sec": 909.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 70,
+       "median_rssi": -33.0,
+       "first_sec": 496.4,
+       "last_sec": 895.7
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 14,
+       "median_rssi": -42.0,
+       "first_sec": 10.6,
+       "last_sec": 439.2
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 3,
+       "median_rssi": -41,
+       "first_sec": 22.3,
+       "last_sec": 457.2
+      },
+      {
+       "band": "mid",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 3,
+       "median_rssi": -36,
+       "first_sec": 162.8,
+       "last_sec": 381.3
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/weak": 1,
+      "STA->AP/n/a": 2
+     }
+    },
+    {
+     "bssid": "02:00:00:00:01:e1",
+     "sent_frames": 339,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 143.2,
+       "last_sec": 143.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -32.0,
+       "first_sec": 155.1,
+       "last_sec": 846.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 2,
+       "median_rssi": -41.5,
+       "first_sec": 155.1,
+       "last_sec": 536.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 5,
+       "median_rssi": -44,
+       "first_sec": 293.9,
+       "last_sec": 610.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -36,
+       "first_sec": 367.3,
+       "last_sec": 367.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "strong",
+       "frames": 3,
+       "median_rssi": -33,
+       "first_sec": 493.2,
+       "last_sec": 493.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -37.0,
+       "first_sec": 494.1,
+       "last_sec": 536.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -41,
+       "first_sec": 494.7,
+       "last_sec": 494.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 494.7,
+       "last_sec": 494.7
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -35.0,
+       "first_sec": 536.7,
+       "last_sec": 536.7
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "mid",
+       "frames": 10,
+       "median_rssi": -35.0,
+       "first_sec": 536.7,
+       "last_sec": 889.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 9,
+       "median_rssi": -33,
+       "first_sec": 536.9,
+       "last_sec": 556.1
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "strong",
+       "frames": 23,
+       "median_rssi": -33,
+       "first_sec": 536.9,
+       "last_sec": 882.0
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 198,
+       "median_rssi": -48.0,
+       "first_sec": 536.9,
+       "last_sec": 889.2
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "weak",
+       "frames": 62,
+       "median_rssi": -46.0,
+       "first_sec": 537.3,
+       "last_sec": 823.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -35.0,
+       "first_sec": 537.4,
+       "last_sec": 556.1
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "weak",
+       "frames": 5,
+       "median_rssi": -39,
+       "first_sec": 537.5,
+       "last_sec": 538.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 6,
+       "median_rssi": -46.5,
+       "first_sec": 538.2,
+       "last_sec": 579.7
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -46,
+       "first_sec": 538.3,
+       "last_sec": 538.3
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -32,
+       "first_sec": 556.1,
+       "last_sec": 556.1
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -35.0,
+       "first_sec": 810.6,
+       "last_sec": 810.6
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -41.5,
+       "first_sec": 155.1,
+       "last_sec": 536.4
+      },
+      {
+       "band": "mid",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 1,
+       "median_rssi": -36,
+       "first_sec": 367.3,
+       "last_sec": 367.3
+      },
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 3,
+       "median_rssi": -33,
+       "first_sec": 493.2,
+       "last_sec": 493.9
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/mid": 2,
+      "STA->AP/n/a": 3
+     }
+    },
+    {
+     "bssid": "02:00:00:00:02:f9",
+     "sent_frames": 329,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 329,
+       "median_rssi": -61,
+       "first_sec": 2.9,
+       "last_sec": 906.3
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:02:23",
+     "sent_frames": 144,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 96,
+       "median_rssi": -74.0,
+       "first_sec": 265.5,
+       "last_sec": 340.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 35,
+       "median_rssi": -36,
+       "first_sec": 266.1,
+       "last_sec": 340.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 13,
+       "median_rssi": -34,
+       "first_sec": 270.0,
+       "last_sec": 340.2
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:03:af",
+     "sent_frames": 137,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 137,
+       "median_rssi": -64,
+       "first_sec": 4.2,
+       "last_sec": 893.1
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:04:2a",
+     "sent_frames": 116,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 96,
+       "median_rssi": -46.0,
+       "first_sec": 68.7,
+       "last_sec": 179.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -33.0,
+       "first_sec": 69.4,
+       "last_sec": 109.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 18,
+       "median_rssi": -36.5,
+       "first_sec": 69.4,
+       "last_sec": 119.6
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:45",
+     "sent_frames": 115,
+     "sent_by_type": [
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 115,
+       "median_rssi": -84,
+       "first_sec": 3.0,
+       "last_sec": 878.8
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:d8",
+     "sent_frames": 75,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 2,
+       "median_rssi": -54.0,
+       "first_sec": 549.6,
+       "last_sec": 549.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -54,
+       "first_sec": 549.9,
+       "last_sec": 549.9
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 26,
+       "median_rssi": -56.0,
+       "first_sec": 549.9,
+       "last_sec": 554.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 13,
+       "median_rssi": -55,
+       "first_sec": 549.9,
+       "last_sec": 554.3
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 7,
+       "median_rssi": -55,
+       "first_sec": 550.2,
+       "last_sec": 555.6
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -55,
+       "first_sec": 550.2,
+       "last_sec": 550.2
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "weak",
+       "frames": 21,
+       "median_rssi": -53,
+       "first_sec": 550.3,
+       "last_sec": 555.7
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -28,
+       "first_sec": 641.0,
+       "last_sec": 641.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -27.0,
+       "first_sec": 643.1,
+       "last_sec": 643.1
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -27,
+       "first_sec": 643.7,
+       "last_sec": 643.7
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 1,
+       "median_rssi": -53,
+       "first_sec": 549.6,
+       "last_sec": 549.6
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 1,
+       "median_rssi": -55,
+       "first_sec": 549.8,
+       "last_sec": 549.8
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/weak": 1,
+      "STA->AP/n/a": 3
+     }
+    },
+    {
+     "bssid": "02:00:00:00:01:72",
+     "sent_frames": 48,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 34,
+       "median_rssi": -66.5,
+       "first_sec": 405.2,
+       "last_sec": 430.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 7,
+       "median_rssi": -36,
+       "first_sec": 405.7,
+       "last_sec": 430.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 7,
+       "median_rssi": -34,
+       "first_sec": 420.4,
+       "last_sec": 430.5
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:3a",
+     "sent_frames": 40,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 34,
+       "median_rssi": -46.5,
+       "first_sec": 197.1,
+       "last_sec": 240.1
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 5,
+       "median_rssi": -37,
+       "first_sec": 227.5,
+       "last_sec": 240.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -34,
+       "first_sec": 227.6,
+       "last_sec": 227.6
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:10",
+     "sent_frames": 33,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 18,
+       "median_rssi": -77.5,
+       "first_sec": 371.9,
+       "last_sec": 390.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 13,
+       "median_rssi": -36,
+       "first_sec": 372.5,
+       "last_sec": 390.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -33.0,
+       "first_sec": 372.6,
+       "last_sec": 372.7
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:03:73",
+     "sent_frames": 31,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 23,
+       "median_rssi": -40,
+       "first_sec": 342.4,
+       "last_sec": 370.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 8,
+       "median_rssi": -37.0,
+       "first_sec": 342.6,
+       "last_sec": 370.3
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:a5",
+     "sent_frames": 26,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 14,
+       "median_rssi": -73.5,
+       "first_sec": 51.0,
+       "last_sec": 56.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 5,
+       "median_rssi": -35,
+       "first_sec": 51.5,
+       "last_sec": 51.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 7,
+       "median_rssi": -33,
+       "first_sec": 51.6,
+       "last_sec": 57.1
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:14",
+     "sent_frames": 23,
+     "sent_by_type": [
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 20,
+       "median_rssi": -82.0,
+       "first_sec": 20.0,
+       "last_sec": 849.7
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -86,
+       "first_sec": 107.7,
+       "last_sec": 107.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 2,
+       "median_rssi": -85.0,
+       "first_sec": 354.8,
+       "last_sec": 354.9
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:ff",
+     "sent_frames": 20,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 16,
+       "median_rssi": -40.5,
+       "first_sec": 9.7,
+       "last_sec": 32.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 10.0,
+       "last_sec": 10.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 3,
+       "median_rssi": -32,
+       "first_sec": 32.9,
+       "last_sec": 33.0
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:b5",
+     "sent_frames": 19,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 7,
+       "median_rssi": -75,
+       "first_sec": 431.3,
+       "last_sec": 440.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 12,
+       "median_rssi": -36.0,
+       "first_sec": 431.8,
+       "last_sec": 440.6
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:03:4a",
+     "sent_frames": 18,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 18,
+       "median_rssi": -54.5,
+       "first_sec": 451.7,
+       "last_sec": 460.6
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    }
+   ]
+  },
+  "WPA3_Trans_Downgrade": {
+   "file": "WPA3_Trans_Downgrade.pcap",
+   "packets": 558623,
+   "duration_sec": 895.1,
+   "bands_dbm": {
+    "strong_at_or_above": -34,
+    "weak_at_or_below": -38
+   },
+   "addresses_sending": 351,
+   "bssids_reported": 20,
+   "bssids": [
+    {
+     "bssid": "02:00:00:00:01:00",
+     "sent_frames": 56056,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "Beacon",
+       "band": "weak",
+       "frames": 11965,
+       "median_rssi": -62,
+       "first_sec": 0.0,
+       "last_sec": 895.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "Beacon",
+       "band": "mid",
+       "frames": 3884,
+       "median_rssi": -36.0,
+       "first_sec": 0.0,
+       "last_sec": 172.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeResp",
+       "band": "weak",
+       "frames": 1891,
+       "median_rssi": -66,
+       "first_sec": 0.2,
+       "last_sec": 892.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 4299,
+       "median_rssi": -64,
+       "first_sec": 0.3,
+       "last_sec": 891.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Beacon",
+       "band": "strong",
+       "frames": 876,
+       "median_rssi": -34.0,
+       "first_sec": 0.4,
+       "last_sec": 169.6
+      },
+      {
+       "type": "data",
+       "frame": "Data",
+       "band": "weak",
+       "frames": 1195,
+       "median_rssi": -64,
+       "first_sec": 3.0,
+       "last_sec": 893.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeResp",
+       "band": "mid",
+       "frames": 119,
+       "median_rssi": -36,
+       "first_sec": 3.8,
+       "last_sec": 169.5
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 29784,
+       "median_rssi": -67.0,
+       "first_sec": 7.5,
+       "last_sec": 895.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "noRSSI",
+       "frames": 1453,
+       "median_rssi": null,
+       "first_sec": 7.7,
+       "last_sec": 377.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeResp",
+       "band": "strong",
+       "frames": 32,
+       "median_rssi": -34.0,
+       "first_sec": 28.8,
+       "last_sec": 168.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 263,
+       "median_rssi": -63,
+       "first_sec": 63.6,
+       "last_sec": 456.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocResp",
+       "band": "weak",
+       "frames": 32,
+       "median_rssi": -66.0,
+       "first_sec": 82.4,
+       "last_sec": 456.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 71,
+       "median_rssi": -65,
+       "first_sec": 83.6,
+       "last_sec": 653.1
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 46,
+       "median_rssi": -36.0,
+       "first_sec": 85.3,
+       "last_sec": 168.1
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 7,
+       "median_rssi": -33,
+       "first_sec": 85.4,
+       "last_sec": 88.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "weak",
+       "frames": 106,
+       "median_rssi": -63.0,
+       "first_sec": 206.1,
+       "last_sec": 324.2
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 33,
+       "median_rssi": -69,
+       "first_sec": 526.0,
+       "last_sec": 646.3
+      }
+     ],
+     "beacon_shapes": [
+      {
+       "frame": "Beacon",
+       "band": "weak",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 4862,
+       "median_rssi": -39.0,
+       "first_sec": 0.0,
+       "last_sec": 172.6
+      },
+      {
+       "frame": "Beacon",
+       "band": "mid",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 3884,
+       "median_rssi": -36.0,
+       "first_sec": 0.0,
+       "last_sec": 172.6
+      },
+      {
+       "frame": "Beacon",
+       "band": "weak",
+       "ssid": "Karim",
+       "ssid_hidden": false,
+       "akms": [
+        "PSK",
+        "SAE"
+       ],
+       "beacon_int": 100,
+       "privacy": true,
+       "pmf_capable": true,
+       "pmf_required": false,
+       "frames": 7103,
+       "median_rssi": -67,
+       "first_sec": 0.1,
+       "last_sec": 895.0
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "weak",
+       "ssid": "Karim",
+       "ssid_hidden": false,
+       "akms": [
+        "PSK",
+        "SAE"
+       ],
+       "beacon_int": 100,
+       "privacy": true,
+       "pmf_capable": true,
+       "pmf_required": false,
+       "frames": 1690,
+       "median_rssi": -66.0,
+       "first_sec": 0.2,
+       "last_sec": 892.0
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "weak",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 201,
+       "median_rssi": -39,
+       "first_sec": 0.2,
+       "last_sec": 170.7
+      },
+      {
+       "frame": "Beacon",
+       "band": "strong",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 876,
+       "median_rssi": -34.0,
+       "first_sec": 0.4,
+       "last_sec": 169.6
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "mid",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 119,
+       "median_rssi": -36,
+       "first_sec": 3.8,
+       "last_sec": 169.5
+      },
+      {
+       "frame": "ProbeResp",
+       "band": "strong",
+       "ssid": "",
+       "ssid_hidden": true,
+       "akms": [
+        "(none)"
+       ],
+       "beacon_int": 16,
+       "privacy": true,
+       "pmf_capable": false,
+       "pmf_required": false,
+       "frames": 32,
+       "median_rssi": -34.0,
+       "first_sec": 28.8,
+       "last_sec": 168.3
+      }
+     ],
+     "auth_sent": [
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 13,
+       "frames": 3,
+       "median_rssi": -43,
+       "first_sec": 63.6,
+       "last_sec": 82.3
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 169,
+       "median_rssi": -64,
+       "first_sec": 79.9,
+       "last_sec": 361.6
+      },
+      {
+       "band": "weak",
+       "alg": "Open",
+       "seq": 2,
+       "status": 0,
+       "frames": 18,
+       "median_rssi": -63.0,
+       "first_sec": 82.4,
+       "last_sec": 456.0
+      },
+      {
+       "band": "weak",
+       "alg": "Open",
+       "seq": 2,
+       "status": 1,
+       "frames": 1,
+       "median_rssi": -39,
+       "first_sec": 82.4,
+       "last_sec": 82.4
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 1,
+       "frames": 66,
+       "median_rssi": -63.0,
+       "first_sec": 187.9,
+       "last_sec": 312.6
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 6,
+       "median_rssi": -66.0,
+       "first_sec": 239.6,
+       "last_sec": 361.8
+      }
+     ],
+     "assoc_req_akm": [
+      {
+       "ssid": "Karim",
+       "akms": [
+        "PSK"
+       ],
+       "frames": 7
+      },
+      {
+       "ssid": "Karim",
+       "akms": [
+        "SAE"
+       ],
+       "frames": 4
+      }
+     ],
+     "eapol": {
+      "AP->STA/weak": 418,
+      "STA->AP/n/a": 32
+     }
+    },
+    {
+     "bssid": "02:00:00:00:00:e8",
+     "sent_frames": 34563,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 38,
+       "median_rssi": -46.0,
+       "first_sec": 0.2,
+       "last_sec": 542.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 10,
+       "median_rssi": -36.0,
+       "first_sec": 60.0,
+       "last_sec": 259.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "weak",
+       "frames": 69,
+       "median_rssi": -48,
+       "first_sec": 187.8,
+       "last_sec": 361.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 24,
+       "median_rssi": -32.0,
+       "first_sec": 193.6,
+       "last_sec": 373.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "strong",
+       "frames": 12,
+       "median_rssi": -33.0,
+       "first_sec": 195.6,
+       "last_sec": 361.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "weak",
+       "frames": 6,
+       "median_rssi": -46.5,
+       "first_sec": 198.1,
+       "last_sec": 361.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 19,
+       "median_rssi": -49,
+       "first_sec": 198.1,
+       "last_sec": 597.7
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "weak",
+       "frames": 1213,
+       "median_rssi": -52,
+       "first_sec": 198.2,
+       "last_sec": 889.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "strong",
+       "frames": 57,
+       "median_rssi": -33,
+       "first_sec": 198.4,
+       "last_sec": 862.1
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 3,
+       "median_rssi": -33,
+       "first_sec": 200.1,
+       "last_sec": 318.1
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "weak",
+       "frames": 5,
+       "median_rssi": -48,
+       "first_sec": 203.2,
+       "last_sec": 321.1
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -35,
+       "first_sec": 217.2,
+       "last_sec": 254.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -32,
+       "first_sec": 227.4,
+       "last_sec": 227.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -34,
+       "first_sec": 295.3,
+       "last_sec": 295.3
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -35.5,
+       "first_sec": 361.9,
+       "last_sec": 361.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 19,
+       "median_rssi": -44,
+       "first_sec": 362.1,
+       "last_sec": 653.1
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 18125,
+       "median_rssi": -33,
+       "first_sec": 362.1,
+       "last_sec": 894.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -36,
+       "first_sec": 362.2,
+       "last_sec": 362.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -34,
+       "first_sec": 363.9,
+       "last_sec": 363.9
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 10742,
+       "median_rssi": -36.0,
+       "first_sec": 366.0,
+       "last_sec": 851.7
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "mid",
+       "frames": 82,
+       "median_rssi": -36.0,
+       "first_sec": 371.7,
+       "last_sec": 870.8
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 4123,
+       "median_rssi": -40,
+       "first_sec": 378.5,
+       "last_sec": 843.9
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 5,
+       "median_rssi": -51,
+       "first_sec": 503.5,
+       "last_sec": 780.7
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 45,
+       "median_rssi": -49,
+       "first_sec": 187.8,
+       "last_sec": 361.7
+      },
+      {
+       "band": "weak",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 19,
+       "median_rssi": -48,
+       "first_sec": 187.9,
+       "last_sec": 361.7
+      },
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 8,
+       "median_rssi": -33.0,
+       "first_sec": 195.6,
+       "last_sec": 361.7
+      },
+      {
+       "band": "weak",
+       "alg": "Open",
+       "seq": 1,
+       "status": 0,
+       "frames": 5,
+       "median_rssi": -47,
+       "first_sec": 198.1,
+       "last_sec": 316.1
+      },
+      {
+       "band": "mid",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 3,
+       "median_rssi": -35,
+       "first_sec": 217.2,
+       "last_sec": 254.3
+      },
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 4,
+       "median_rssi": -32.0,
+       "first_sec": 217.5,
+       "last_sec": 262.1
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/mid": 2,
+      "AP->STA/strong": 3,
+      "AP->STA/weak": 17,
+      "STA->AP/n/a": 394
+     }
+    },
+    {
+     "bssid": "02:00:00:00:00:f4",
+     "sent_frames": 23493,
+     "sent_by_type": [
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 17137,
+       "median_rssi": -31,
+       "first_sec": 2.2,
+       "last_sec": 894.9
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 4106,
+       "median_rssi": -31.0,
+       "first_sec": 2.8,
+       "last_sec": 895.0
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "strong",
+       "frames": 96,
+       "median_rssi": -30.0,
+       "first_sec": 21.7,
+       "last_sec": 879.1
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 136,
+       "median_rssi": -73.0,
+       "first_sec": 22.0,
+       "last_sec": 876.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 111,
+       "median_rssi": -32,
+       "first_sec": 22.7,
+       "last_sec": 856.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 18,
+       "median_rssi": -29.0,
+       "first_sec": 23.3,
+       "last_sec": 119.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Disassoc",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -29,
+       "first_sec": 23.3,
+       "last_sec": 23.3
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 5,
+       "median_rssi": -35,
+       "first_sec": 79.8,
+       "last_sec": 856.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "strong",
+       "frames": 4,
+       "median_rssi": -31.5,
+       "first_sec": 79.9,
+       "last_sec": 82.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -30,
+       "first_sec": 82.4,
+       "last_sec": 82.4
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 108,
+       "median_rssi": -38.0,
+       "first_sec": 91.7,
+       "last_sec": 889.1
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 292,
+       "median_rssi": -35.0,
+       "first_sec": 288.9,
+       "last_sec": 894.0
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 1184,
+       "median_rssi": -35.0,
+       "first_sec": 299.4,
+       "last_sec": 894.0
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "mid",
+       "frames": 14,
+       "median_rssi": -35.0,
+       "first_sec": 330.1,
+       "last_sec": 876.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 80,
+       "median_rssi": -40.0,
+       "first_sec": 374.6,
+       "last_sec": 892.4
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "noRSSI",
+       "frames": 200,
+       "median_rssi": null,
+       "first_sec": 696.8,
+       "last_sec": 879.5
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -32.0,
+       "first_sec": 79.9,
+       "last_sec": 82.3
+      },
+      {
+       "band": "strong",
+       "alg": "Open",
+       "seq": 1,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -31.5,
+       "first_sec": 82.4,
+       "last_sec": 82.4
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/strong": 2,
+      "STA->AP/n/a": 3
+     }
+    },
+    {
+     "bssid": "02:00:00:00:01:05",
+     "sent_frames": 22369,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 96,
+       "median_rssi": -65.0,
+       "first_sec": 14.5,
+       "last_sec": 593.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 144,
+       "median_rssi": -22.0,
+       "first_sec": 15.2,
+       "last_sec": 595.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "strong",
+       "frames": 5,
+       "median_rssi": -21,
+       "first_sec": 63.6,
+       "last_sec": 340.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -21.5,
+       "first_sec": 239.6,
+       "last_sec": 340.7
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 2244,
+       "median_rssi": -25.0,
+       "first_sec": 239.6,
+       "last_sec": 894.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 96,
+       "median_rssi": -21.0,
+       "first_sec": 239.7,
+       "last_sec": 372.2
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 11517,
+       "median_rssi": -25,
+       "first_sec": 240.6,
+       "last_sec": 895.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "strong",
+       "frames": 5375,
+       "median_rssi": -22,
+       "first_sec": 240.6,
+       "last_sec": 838.5
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "strong",
+       "frames": 2782,
+       "median_rssi": -25.0,
+       "first_sec": 240.7,
+       "last_sec": 894.6
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "weak",
+       "frames": 37,
+       "median_rssi": -54,
+       "first_sec": 241.4,
+       "last_sec": 838.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -47,
+       "first_sec": 242.7,
+       "last_sec": 242.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "Deauth",
+       "band": "strong",
+       "frames": 1,
+       "median_rssi": -22,
+       "first_sec": 329.9,
+       "last_sec": 329.9
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 18,
+       "median_rssi": -53.0,
+       "first_sec": 433.7,
+       "last_sec": 823.2
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 12,
+       "median_rssi": -53.5,
+       "first_sec": 459.9,
+       "last_sec": 837.4
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 22,
+       "median_rssi": -45.0,
+       "first_sec": 460.9,
+       "last_sec": 894.2
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -36.0,
+       "first_sec": 503.6,
+       "last_sec": 536.8
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 12,
+       "median_rssi": -35.0,
+       "first_sec": 543.8,
+       "last_sec": 769.5
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -36,
+       "first_sec": 769.3,
+       "last_sec": 769.3
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 1,
+       "status": 0,
+       "frames": 3,
+       "median_rssi": -21,
+       "first_sec": 63.6,
+       "last_sec": 340.6
+      },
+      {
+       "band": "strong",
+       "alg": "SAE",
+       "seq": 2,
+       "status": 0,
+       "frames": 2,
+       "median_rssi": -21.5,
+       "first_sec": 239.6,
+       "last_sec": 340.7
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/strong": 5,
+      "STA->AP/n/a": 13
+     }
+    },
+    {
+     "bssid": "02:00:00:00:01:54",
+     "sent_frames": 6878,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -37,
+       "first_sec": 456.0,
+       "last_sec": 456.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "Auth",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -35,
+       "first_sec": 456.0,
+       "last_sec": 456.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "AssocReq",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -35,
+       "first_sec": 456.0,
+       "last_sec": 456.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 5,
+       "median_rssi": -33,
+       "first_sec": 456.1,
+       "last_sec": 673.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "strong",
+       "frames": 6,
+       "median_rssi": -32.5,
+       "first_sec": 456.2,
+       "last_sec": 461.9
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "strong",
+       "frames": 924,
+       "median_rssi": -30.0,
+       "first_sec": 456.2,
+       "last_sec": 894.7
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "strong",
+       "frames": 1062,
+       "median_rssi": -32.0,
+       "first_sec": 456.5,
+       "last_sec": 839.1
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "mid",
+       "frames": 928,
+       "median_rssi": -36.0,
+       "first_sec": 456.5,
+       "last_sec": 841.4
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAck",
+       "band": "weak",
+       "frames": 2789,
+       "median_rssi": -41,
+       "first_sec": 456.6,
+       "last_sec": 895.0
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "weak",
+       "frames": 672,
+       "median_rssi": -42.0,
+       "first_sec": 457.6,
+       "last_sec": 889.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 12,
+       "median_rssi": -46.0,
+       "first_sec": 457.7,
+       "last_sec": 751.6
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "mid",
+       "frames": 325,
+       "median_rssi": -36,
+       "first_sec": 458.0,
+       "last_sec": 847.2
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "strong",
+       "frames": 62,
+       "median_rssi": -32.0,
+       "first_sec": 460.3,
+       "last_sec": 893.2
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -40,
+       "first_sec": 462.0,
+       "last_sec": 462.0
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "weak",
+       "frames": 61,
+       "median_rssi": -41,
+       "first_sec": 464.4,
+       "last_sec": 842.4
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "weak",
+       "frames": 10,
+       "median_rssi": -42.0,
+       "first_sec": 495.8,
+       "last_sec": 495.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "Action",
+       "band": "mid",
+       "frames": 2,
+       "median_rssi": -35.5,
+       "first_sec": 519.3,
+       "last_sec": 520.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "mid",
+       "frames": 13,
+       "median_rssi": -37,
+       "first_sec": 519.9,
+       "last_sec": 749.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 3,
+       "median_rssi": -35,
+       "first_sec": 673.5,
+       "last_sec": 788.3
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [
+      {
+       "band": "mid",
+       "alg": "Open",
+       "seq": 1,
+       "status": 0,
+       "frames": 1,
+       "median_rssi": -35,
+       "first_sec": 456.0,
+       "last_sec": 456.0
+      }
+     ],
+     "assoc_req_akm": [],
+     "eapol": {
+      "AP->STA/strong": 3,
+      "STA->AP/n/a": 8
+     }
+    },
+    {
+     "bssid": "02:00:00:00:00:4a",
+     "sent_frames": 3629,
+     "sent_by_type": [
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "mid",
+       "frames": 1168,
+       "median_rssi": -37.0,
+       "first_sec": 0.3,
+       "last_sec": 889.8
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "weak",
+       "frames": 1173,
+       "median_rssi": -38,
+       "first_sec": 8.6,
+       "last_sec": 889.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "weak",
+       "frames": 274,
+       "median_rssi": -39.0,
+       "first_sec": 28.1,
+       "last_sec": 889.4
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "mid",
+       "frames": 229,
+       "median_rssi": -37,
+       "first_sec": 30.1,
+       "last_sec": 889.6
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "noRSSI",
+       "frames": 30,
+       "median_rssi": null,
+       "first_sec": 91.1,
+       "last_sec": 478.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "mid",
+       "frames": 404,
+       "median_rssi": -37.0,
+       "first_sec": 294.3,
+       "last_sec": 889.9
+      },
+      {
+       "type": "data",
+       "frame": "Null",
+       "band": "strong",
+       "frames": 21,
+       "median_rssi": -34,
+       "first_sec": 295.3,
+       "last_sec": 889.4
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "weak",
+       "frames": 272,
+       "median_rssi": -38.0,
+       "first_sec": 296.2,
+       "last_sec": 889.9
+      },
+      {
+       "type": "data",
+       "frame": "QoSNull",
+       "band": "strong",
+       "frames": 5,
+       "median_rssi": -34,
+       "first_sec": 345.4,
+       "last_sec": 733.8
+      },
+      {
+       "type": "data",
+       "frame": "QoSData",
+       "band": "strong",
+       "frames": 10,
+       "median_rssi": -34.0,
+       "first_sec": 367.8,
+       "last_sec": 747.3
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "weak",
+       "frames": 21,
+       "median_rssi": -38,
+       "first_sec": 462.2,
+       "last_sec": 870.6
+      },
+      {
+       "type": "ctrl",
+       "frame": "BlockAckReq",
+       "band": "mid",
+       "frames": 22,
+       "median_rssi": -37.0,
+       "first_sec": 462.2,
+       "last_sec": 870.6
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:ae",
+     "sent_frames": 243,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 144,
+       "median_rssi": -62.0,
+       "first_sec": 158.5,
+       "last_sec": 234.8
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 99,
+       "median_rssi": -21,
+       "first_sec": 159.3,
+       "last_sec": 235.3
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:6d",
+     "sent_frames": 193,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 193,
+       "median_rssi": -65,
+       "first_sec": 2.2,
+       "last_sec": 892.0
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:b3",
+     "sent_frames": 157,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 93,
+       "median_rssi": -64,
+       "first_sec": 63.8,
+       "last_sec": 127.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 64,
+       "median_rssi": -22.5,
+       "first_sec": 64.5,
+       "last_sec": 127.5
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:10",
+     "sent_frames": 104,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 60,
+       "median_rssi": -63.0,
+       "first_sec": 17.8,
+       "last_sec": 56.6
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 44,
+       "median_rssi": -22.0,
+       "first_sec": 18.5,
+       "last_sec": 56.9
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:99",
+     "sent_frames": 67,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 41,
+       "median_rssi": -65,
+       "first_sec": 131.1,
+       "last_sec": 147.2
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 26,
+       "median_rssi": -23.5,
+       "first_sec": 131.8,
+       "last_sec": 147.7
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:e2",
+     "sent_frames": 53,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 35,
+       "median_rssi": -64,
+       "first_sec": 330.0,
+       "last_sec": 340.5
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 18,
+       "median_rssi": -22.0,
+       "first_sec": 330.8,
+       "last_sec": 336.1
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:45",
+     "sent_frames": 45,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 29,
+       "median_rssi": -66,
+       "first_sec": 3.0,
+       "last_sec": 9.1
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 16,
+       "median_rssi": -22.0,
+       "first_sec": 3.7,
+       "last_sec": 9.5
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:74",
+     "sent_frames": 26,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 26,
+       "median_rssi": -80.5,
+       "first_sec": 11.1,
+       "last_sec": 731.5
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:1a",
+     "sent_frames": 25,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 25,
+       "median_rssi": -81,
+       "first_sec": 60.6,
+       "last_sec": 861.5
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:f9",
+     "sent_frames": 15,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 15,
+       "median_rssi": -65,
+       "first_sec": 123.2,
+       "last_sec": 858.0
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:86",
+     "sent_frames": 6,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 6,
+       "median_rssi": -90.5,
+       "first_sec": 31.5,
+       "last_sec": 719.0
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:4c",
+     "sent_frames": 5,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 5,
+       "median_rssi": -63,
+       "first_sec": 345.6,
+       "last_sec": 345.7
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:01:a3",
+     "sent_frames": 4,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 2,
+       "median_rssi": -32.0,
+       "first_sec": 314.6,
+       "last_sec": 314.9
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "mid",
+       "frames": 1,
+       "median_rssi": -35,
+       "first_sec": 314.7,
+       "last_sec": 314.7
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -40,
+       "first_sec": 314.8,
+       "last_sec": 314.8
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    },
+    {
+     "bssid": "02:00:00:00:00:4f",
+     "sent_frames": 4,
+     "sent_by_type": [
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "strong",
+       "frames": 3,
+       "median_rssi": -33,
+       "first_sec": 314.6,
+       "last_sec": 315.0
+      },
+      {
+       "type": "mgmt",
+       "frame": "ProbeReq",
+       "band": "weak",
+       "frames": 1,
+       "median_rssi": -40,
+       "first_sec": 314.8,
+       "last_sec": 314.8
+      }
+     ],
+     "beacon_shapes": [],
+     "auth_sent": [],
+     "assoc_req_akm": [],
+     "eapol": {}
+    }
+   ]
+  }
+ }
+}

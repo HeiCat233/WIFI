@@ -1,0 +1,119 @@
+{
+  "pcap": "data/raw/ForcedWPA2_WPA3Only.pcap",
+  "params": {
+    "delta_t_sec": 120.0,
+    "rssi_margin_db": 10.0,
+    "min_frames": 2,
+    "shape_min_frames": 5
+  },
+  "beacons": 23647,
+  "duration_sec": 909.475,
+  "ssids": [
+    "Karim"
+  ],
+  "bssids": 1,
+  "akm_distribution": {
+    "00-0f-ac:8": 4244,
+    "(none)": 19403
+  },
+  "known_wpa3_ssids": [
+    "Karim"
+  ],
+  "transition_bssids": [],
+  "wpa2_only_bssids": [],
+  "top_bssids": [
+    {
+      "bssid": "02:00:00:00:02:b3",
+      "ssid": "Karim",
+      "akms": [
+        "00-0f-ac:8"
+      ],
+      "frames": 23647,
+      "first_ts": 1773617672.791,
+      "last_ts": 1773618582.266,
+      "mean_rssi": -28.9,
+      "populations": [
+        {
+          "ssid": "",
+          "ssid_hidden": true,
+          "akms": [
+            "(none)"
+          ],
+          "beacon_int": 16,
+          "privacy": true,
+          "pmf_capable": false,
+          "pmf_required": false,
+          "frames": 19403,
+          "median_rssi": -26.0,
+          "first_ts": 1773617675.540044,
+          "last_ts": 1773618125.585115
+        },
+        {
+          "ssid": "Karim",
+          "ssid_hidden": false,
+          "akms": [
+            "00-0f-ac:8"
+          ],
+          "beacon_int": 100,
+          "privacy": true,
+          "pmf_capable": true,
+          "pmf_required": true,
+          "frames": 4244,
+          "median_rssi": -43.0,
+          "first_ts": 1773617672.791475,
+          "last_ts": 1773618582.266394
+        }
+      ]
+    }
+  ],
+  "mixed_bssids": [
+    "02:00:00:00:02:b3"
+  ],
+  "n_alerts": 0,
+  "alerts_per_hour": 0.0,
+  "alerts": [],
+  "single_frame_alarms": 0,
+  "single_frame_alarms_per_hour": 0.0,
+  "n_shape_alerts": 1,
+  "shape_alerts": [
+    {
+      "ts": 1773617675.634,
+      "bssid": "02:00:00:00:02:b3",
+      "frames": 5,
+      "other_frames": 16,
+      "other_first_ts": 1773617672.791,
+      "rssi_delta": 20.0,
+      "shape": {
+        "ssid": "",
+        "ssid_hidden": true,
+        "akms": [
+          "(none)"
+        ],
+        "beacon_int": 16,
+        "privacy": true,
+        "pmf_capable": false,
+        "pmf_required": false,
+        "frames": 0,
+        "median_rssi": null,
+        "first_ts": null,
+        "last_ts": null
+      },
+      "other": {
+        "ssid": "Karim",
+        "ssid_hidden": false,
+        "akms": [
+          "00-0f-ac:8"
+        ],
+        "beacon_int": 100,
+        "privacy": true,
+        "pmf_capable": true,
+        "pmf_required": true,
+        "frames": 0,
+        "median_rssi": null,
+        "first_ts": null,
+        "last_ts": null
+      }
+    }
+  ],
+  "elapsed_sec": 52.32
+}

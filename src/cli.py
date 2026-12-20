@@ -4,18 +4,24 @@
     python -m src.cli scan  --pcap data/raw/SAE_Auth.pcap --out results/scan.json
     python -m src.cli detect --pcap data/raw/SAE_Auth.pcap --window 10 --out results/detect.json
     python -m src.cli scan-csv --csv data/raw/SAE_Auth.csv --out results/scan_csv.json
+    python -m src.cli downgrade --pcap data/raw/ForcedWPA2_WPA3Only.pcap --out results/downgrade.json
 """
 from __future__ import annotations
 
 import argparse
 import json
+import time
 from collections import Counter
+from dataclasses import asdict
 from pathlib import Path
 
 from .detect.cusum import CusumDetector, fit_normal_params
-from .features.rsn import AKM_PSK, AKM_SAE, parse_beacon
+from .config import CONFIG
+from .detect.downgrade import BssidShapeCheck, DowngradeStateMachine, single_frame_rule
+from .features.rsn import AKM_PSK, AKM_SAE, bssid_populations, mixed_bssids, parse_beacon
 from .features.sae import parse_sae
 from .features.windows import aggregate, series_by_bssid
+from .io.beacon_reader import iter_beacons
 from .io.csv_reader import aggregate_events, load_sae_events
 from .io.pcap_fast import iter_sae_fast
 from .io.pcap_reader import iter_packets
@@ -124,6 +130,100 @@ def cmd_detect(args) -> int:
     return 0
 
 
+def cmd_downgrade(args) -> int:
+    """Beacon 序列状态机 + 同一 BSSID 下 Beacon 形态不一致的检查。
+
+    单帧规则需要已知 WPA3 SSID 集合，这里取抓包里出现过 SAE AKM 的 SSID。
+    """
+    t0 = time.time()
+    beacons = list(iter_beacons(args.pcap, limit=args.limit))
+    if not beacons:
+        print("no beacon frames found")
+        return 1
+
+    akm_counter = Counter()
+    per_bssid: dict[str, dict] = {}
+    for _, b in beacons:
+        akm_counter[",".join(sorted(b.akms)) or "(none)"] += 1
+        v = per_bssid.setdefault(b.bssid, {"ssid": b.ssid, "akms": b.akms, "frames": 0,
+                                           "first_ts": b.ts, "last_ts": b.ts,
+                                           "rssi_sum": 0.0, "rssi_n": 0})
+        v["akms"], v["frames"], v["last_ts"] = b.akms, v["frames"] + 1, b.ts
+        if b.rssi is not None:
+            v["rssi_sum"] += b.rssi
+            v["rssi_n"] += 1
+
+    def view(bssid: str, v: dict) -> dict:
+        return {
+            "bssid": bssid,
+            "ssid": v["ssid"],
+            "akms": sorted(v["akms"]) or ["(none)"],
+            "frames": v["frames"],
+            "first_ts": round(v["first_ts"], 3),
+            "last_ts": round(v["last_ts"], 3),
+            "mean_rssi": round(v["rssi_sum"] / v["rssi_n"], 1) if v["rssi_n"] else None,
+        }
+
+    transition = [view(m, v) for m, v in per_bssid.items()
+                  if AKM_SAE in v["akms"] and AKM_PSK in v["akms"]]
+    wpa2_only = [view(m, v) for m, v in per_bssid.items()
+                 if v["akms"] == frozenset({AKM_PSK})]
+    ranked = sorted(per_bssid.items(), key=lambda kv: -kv[1]["frames"])
+    known = {b.ssid for _, b in beacons if AKM_SAE in b.akms and b.ssid}
+    pops = bssid_populations([b for _, b in beacons])
+
+    sm = DowngradeStateMachine(delta_t_sec=args.delta_t, rssi_margin_db=args.rssi_margin,
+                               min_frames=args.min_frames)
+    chk = BssidShapeCheck(min_frames=args.shape_min_frames)
+    alerts, single, shape_alerts = [], 0, []
+    for _, b in beacons:
+        if single_frame_rule(b, known):
+            single += 1
+        a = sm.update(b)
+        if a is not None:
+            row = asdict(a)
+            row.update({k: round(x, 3) for k, x in row.items() if isinstance(x, float)})
+            alerts.append(row)
+        s = chk.update(b)
+        if s is not None:
+            shape_alerts.append(s.row())
+
+    duration = beacons[-1][1].ts - beacons[0][1].ts
+    hours = duration / 3600
+
+    def per_hour(n: int) -> float | None:
+        return round(n / hours, 3) if hours > 0 else None
+
+    out = {
+        "pcap": str(args.pcap),
+        "params": {"delta_t_sec": args.delta_t, "rssi_margin_db": args.rssi_margin,
+                   "min_frames": args.min_frames, "shape_min_frames": args.shape_min_frames},
+        "beacons": len(beacons),
+        "duration_sec": round(duration, 3),
+        "ssids": sorted({b.ssid for _, b in beacons if b.ssid}),
+        "bssids": len(per_bssid),
+        "akm_distribution": dict(akm_counter),
+        "known_wpa3_ssids": sorted(known),
+        "transition_bssids": transition,
+        "wpa2_only_bssids": wpa2_only,
+        "top_bssids": [{**view(m, v), "populations": pops.get(m, [])[:3]}
+                       for m, v in ranked[:args.top]],
+        # 同一 BSSID 下出现多种 Beacon 形态：伪造 AP 克隆了目标 AP 的地址
+        "mixed_bssids": mixed_bssids(pops),
+        "n_alerts": len(alerts),
+        "alerts_per_hour": per_hour(len(alerts)),
+        "alerts": alerts[:args.top],
+        "single_frame_alarms": single,
+        "single_frame_alarms_per_hour": per_hour(single),
+        # 同一 BSSID 下两种及以上 Beacon 形态各自凑够 shape_min_frames 帧；每种组合只报一次
+        "n_shape_alerts": len(shape_alerts),
+        "shape_alerts": shape_alerts[:args.top],
+        "elapsed_sec": round(time.time() - t0, 2),
+    }
+    _dump(out, args.out)
+    return 0
+
+
 def cmd_scan_csv(args) -> int:
     events, meta = load_sae_events(args.csv)
     out = {"csv": str(args.csv), **meta}
@@ -204,6 +304,18 @@ def build_parser() -> argparse.ArgumentParser:
     p4.add_argument("--min-windows", type=int, default=10)
     p4.add_argument("--out", default=None)
     p4.set_defaults(func=cmd_detect_csv)
+
+    p5 = sub.add_parser("downgrade", help="Beacon 序列状态机：过渡模式降级检测")
+    p5.add_argument("--pcap", required=True)
+    p5.add_argument("--delta-t", type=float, default=CONFIG.downgrade.delta_t_sec)
+    p5.add_argument("--rssi-margin", type=float, default=CONFIG.downgrade.rssi_margin_db)
+    p5.add_argument("--min-frames", type=int, default=2)
+    p5.add_argument("--shape-min-frames", type=int, default=CONFIG.downgrade.shape_min_frames,
+                    help="形态检查：同一 BSSID 下每种形态至少几帧才参与比较")
+    p5.add_argument("--limit", type=int, default=None)
+    p5.add_argument("--top", type=int, default=50, help="JSON 里最多列出的 BSSID / 报警条数")
+    p5.add_argument("--out", default=None)
+    p5.set_defaults(func=cmd_downgrade)
 
     return ap
 
