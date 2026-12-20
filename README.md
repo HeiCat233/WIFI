@@ -36,6 +36,8 @@ wpa3-guard/
 │   ├── figures.md             # 图表清单
 │   ├── report_outline.md      # 报告提纲
 │   ├── code_ownership.md      # 代码归属与工作量
+│   ├── 答辩讲稿.md            # 21 页 PPT 的逐页讲稿
+│   ├── 答辩知识清单.md        # 零基础答辩学习地图与问题库目录
 │   └── 期末汇报_WPA3过渡模式降级.pptx  # 答辩 PPT（云大模板，21 页）
 ├── src/
 │   ├── config.py
